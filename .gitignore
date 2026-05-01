@@ -1,0 +1,21 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables / Secrets
+.env
+instance/
+.pytest_cache/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Flask/PythonAnywhere specific
+*.log

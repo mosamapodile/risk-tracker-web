@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <title>Risk Tracker</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Risk Tracker 🌹</h1>
+        
+        <form action="/add" method="POST">
+            <input type="text" name="title" placeholder="What's the risk?" required style="width: 90%;">
+            <br>
+            <label>Impact (1-5):</label>
+            <input type="number" name="impact" min="1" max="5" value="1">
+            <label>Likelihood (1-5):</label>
+            <input type="number" name="likelihood" min="1" max="5" value="1">
+            <br>
+            <button type="submit" style="width: 100%;">Log Risk</button>
+        </form>
+
+        <hr style="border: 0.5px solid var(--soft-rose); margin: 20px 0;">
+
+        {% for risk in risks %}
+        <div class="risk-card">
+            <span><strong>{{ risk.title }}</strong></span>
+            <span>Score: {{ risk.score }}</span>
+        </div>
+        {% endfor %}
+    </div>
+</body>
+</html>

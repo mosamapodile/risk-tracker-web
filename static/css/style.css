@@ -1,0 +1,51 @@
+:root {
+    --soft-rose: #fce0e8;
+    --deep-rose: #ff80df;
+    --rose-white: #fff0f0;
+    --text-gray: #4a4a4a;
+}
+
+body {
+    background-color: var(--rose-white);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-gray);
+    margin: 40px;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(255, 128, 223, 0.1);
+}
+
+h1 { color: var(--deep-rose); text-align: center; }
+
+.risk-card {
+    background: var(--rose-white);
+    border-left: 5px solid var(--deep-rose);
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+
+input, button {
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid var(--soft-rose);
+    border-radius: 8px;
+}
+
+button {
+    background-color: var(--deep-rose);
+    color: white;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+}
+
+button:hover { opacity: 0.8; }
